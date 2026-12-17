@@ -10,6 +10,6 @@ alone gets unplugged whenever that neighbour's stream stalls.
 Run it with `OUTPUT_DIR=/tmp/out-router python3 main.py`, then read
 `/tmp/out-router/entry.txt`.
 
-[![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68?utm_source=badge)
-[![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/Buruhcrypto777/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68?utm_source=badge)
-[![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/Buruhcrypto777/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68?utm_source=badge)
+[![make.fun badge](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68.svg)](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68.svg)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/Buruhcrypto777/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/rank.svg)](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/Buruhcrypto777/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/rank.svg)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/Buruhcrypto777/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/reward.svg)](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/Buruhcrypto777/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/reward.svg)
